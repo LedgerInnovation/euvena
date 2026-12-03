@@ -37,9 +37,13 @@ export function HistoryScreen({
 }: HistoryScreenProps) {
   const [openId, setOpenId] = useState<string | null>(null);
   const { strings } = useLocale();
-  useEffect(() => {
+  // A new ask for the history closes an open entry. Adjusted during render, so
+  // the list shows in the same commit instead of after a second render.
+  const [seenListRequest, setSeenListRequest] = useState(listRequested);
+  if (listRequested !== seenListRequest) {
+    setSeenListRequest(listRequested);
     setOpenId(null);
-  }, [listRequested]);
+  }
   // The system back on Android returns from an open entry to the list, only
   // while the history is the tab on screen.
   useEffect(() => {
