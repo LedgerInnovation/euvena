@@ -298,7 +298,7 @@ Store builds are made with EAS from `eas.json`:
 | `preview` | Internal distribution builds for test devices |
 | `production` | Store builds: an Android app bundle for Play App Signing, build numbers kept by EAS and raised on each build |
 
-`app.json` carries the store-facing settings: version 1.0.0, iPhone only, no non-exempt
+`app.json` carries the store-facing settings: version 1.0.1, iPhone only, no non-exempt
 encryption, a privacy manifest that declares no tracking and no collected data plus the
 required-reason APIs the dependencies use, and the camera prompt in the seven wallet languages
 (`locales/`). `expo-system-ui` lets the Android build follow the light or dark appearance. Android

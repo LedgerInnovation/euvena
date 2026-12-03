@@ -2,7 +2,7 @@
   "expo": {
     "name": "Euvena",
     "slug": "euvena",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "scheme": "euvena",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
